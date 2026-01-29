@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: #0a0a0a;
+  color: #ffffff;
+}
+
+#root {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Smooth transitions */
+* {
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FACC15;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #EAB308;
+}
+
+/* Utility classes */
+.text-primary {
+  color: #FACC15;
+}
+
+.bg-dark-bg {
+  background-color: #0a0a0a;
+}
+
+.bg-dark-gray {
+  background-color: #1a1a1a;
+}
+
+.border-dark {
+  border-color: #2a2a2a;
+}
+
+.shadow-elevated {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+}
+
+.shadow-card-hover {
+  box-shadow: 0 8px 16px rgba(250, 204, 21, 0.1);
+}
